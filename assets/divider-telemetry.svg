@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 44" width="860" height="44" role="img" aria-label="Section 03: Live Telemetry">
+  <defs>
+    <linearGradient id="dLine3" x1="308" y1="0" x2="858" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#00f0ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulseLine { 0% { stroke-dashoffset: 380; } 100% { stroke-dashoffset: 0; } }
+      .pulseL { stroke-dasharray: 64 316; animation: pulseLine 3.4s linear infinite; }
+    </style>
+  </defs>
+  <polygon points="0,8 66,8 78,22 66,36 0,36" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.75" stroke-width="1"/>
+  <text x="34" y="26.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#6ee7b7" letter-spacing="1">03 //</text>
+  <text x="94" y="27.5" class="mono" font-size="15" font-weight="700" fill="#f0f6fc" letter-spacing="2.4">LIVE TELEMETRY</text>
+  <line x1="308" y1="22" x2="858" y2="22" stroke="url(#dLine3)" stroke-width="1.5"/>
+  <line x1="308" y1="22" x2="858" y2="22" stroke="#10b981" stroke-width="2" class="pulseL"/>
+  <circle cx="852" cy="22" r="2.5" fill="#00f0ff"/>
+</svg>
