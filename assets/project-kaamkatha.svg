@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 222" width="420" height="222" role="img" aria-label="KaamKatha Project Card">
+  <defs>
+    <linearGradient id="c1Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b101b"/>
+    </linearGradient>
+    <linearGradient id="c1Top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="60%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.2"/>
+    </linearGradient>
+    <radialGradient id="c1Aura" cx="92%" cy="14%" r="55%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c1Clip">
+      <rect x="1" y="1" width="418" height="220" rx="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes livePulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .live { animation: livePulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#c1Clip)">
+    <rect x="0" y="0" width="420" height="222" fill="url(#c1Bg)"/>
+    <rect x="0" y="0" width="420" height="222" fill="url(#c1Aura)"/>
+    <rect x="0" y="0" width="420" height="3" fill="url(#c1Top)"/>
+
+    <!-- Top Metadata Row -->
+    <text x="22" y="28" class="mono" font-size="10" fill="#64748b" letter-spacing="1.4">DEPLOYED // 01</text>
+    <rect x="330" y="14" width="68" height="20" rx="10" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="344" cy="24" r="3" fill="#10b981" class="live"/>
+    <text x="353" y="27.5" class="mono" font-size="9.5" font-weight="700" fill="#6ee7b7" letter-spacing="0.8">LIVE</text>
+
+    <!-- Title + Subtitle -->
+    <text x="22" y="64" class="sans" font-size="22" font-weight="700" fill="#f8fafc">KaamKatha</text>
+    <text x="22" y="84" class="mono" font-size="11.5" fill="#00f0ff">Voice-First Hinglish Work Ledger</text>
+
+    <!-- Description -->
+    <text x="22" y="112" class="sans" font-size="12.5" fill="#9fb1c8">Mobile-first voice ledger, portable Work Passport,</text>
+    <text x="22" y="130" class="sans" font-size="12.5" fill="#9fb1c8">and PDF invoice reminders for India's workforce.</text>
+
+    <!-- Tech Pills -->
+    <g class="mono" font-size="9.8" font-weight="600">
+      <rect x="22" y="148" width="76" height="22" rx="5" fill="#111c30" stroke="#1e3a5f"/>
+      <text x="60" y="162.5" text-anchor="middle" fill="#93c5fd">Next.js 15</text>
+
+      <rect x="104" y="148" width="64" height="22" rx="5" fill="#111c30" stroke="#1e3a5f"/>
+      <text x="136" y="162.5" text-anchor="middle" fill="#67e8f9">React 19</text>
+
+      <rect x="174" y="148" width="78" height="22" rx="5" fill="#111c30" stroke="#1e3a5f"/>
+      <text x="213" y="162.5" text-anchor="middle" fill="#93c5fd">TypeScript</text>
+
+      <rect x="258" y="148" width="58" height="22" rx="5" fill="#111c30" stroke="#1e3a5f"/>
+      <text x="287" y="162.5" text-anchor="middle" fill="#6ee7b7">Prisma</text>
+
+      <rect x="322" y="148" width="56" height="22" rx="5" fill="#111c30" stroke="#1e3a5f"/>
+      <text x="350" y="162.5" text-anchor="middle" fill="#cbd5e1">SQLite</text>
+    </g>
+
+    <!-- Footer Bar -->
+    <line x1="22" y1="184" x2="398" y2="184" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="28" cy="202" r="4.5" fill="#3178c6"/>
+    <text x="40" y="206" class="mono" font-size="11" fill="#cbd5e1">TypeScript</text>
+    <text x="398" y="206" text-anchor="end" class="mono" font-size="11" fill="#00f0ff">kaam-katha.vercel.app ↗</text>
+  </g>
+
+  <rect x="1" y="1" width="418" height="220" rx="14" fill="none" stroke="#1f344d" stroke-width="1.2"/>
+</svg>
