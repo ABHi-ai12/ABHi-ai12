@@ -124,16 +124,13 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ABHi-ai12&bg_color=0d1117&color=00f0ff&line=00f0ff&point=8b5cf6&area=true&area_color=00f0ff&hide_border=true&custom_title=ABHi-ai12%20%2F%2F%20Contribution%20Signal" alt="Contribution Signal Graph" width="98%" />
 </a>
 
-<!--
-CONTRIBUTION SNAKE (Uncomment after .github/workflows/snake.yml finishes its first run!)
-
 <br/><br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ABHi-ai12/ABHi-ai12/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ABHi-ai12/ABHi-ai12/output/github-contribution-grid-snake.svg" />
   <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/ABHi-ai12/ABHi-ai12/output/github-contribution-grid-snake-dark.svg" width="98%" />
 </picture>
--->
 
 </div>
 
