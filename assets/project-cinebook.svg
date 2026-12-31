@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 120" width="860" height="120" role="img" aria-label="CineBook Movie Ticket Booking System Card">
+  <defs>
+    <linearGradient id="c3Bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1526"/>
+      <stop offset="55%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#141320"/>
+    </linearGradient>
+    <linearGradient id="c3Accent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <clipPath id="c3Clip">
+      <rect x="1" y="1" width="858" height="118" rx="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#c3Clip)">
+    <rect x="0" y="0" width="860" height="120" fill="url(#c3Bg)"/>
+    <rect x="0" y="0" width="4" height="120" fill="url(#c3Accent)"/>
+
+    <!-- Minimal Clapperboard / Cinema Icon Badge -->
+    <rect x="24" y="28" width="64" height="64" rx="12" fill="#111d33" stroke="#264063" stroke-width="1"/>
+    <g fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(40, 44)">
+      <rect x="2" y="6" width="28" height="22" rx="3"/>
+      <line x1="2" y1="12" x2="30" y2="12"/>
+      <line x1="9" y1="6" x2="6" y2="12"/>
+      <line x1="17" y1="6" x2="14" y2="12"/>
+      <line x1="25" y1="6" x2="22" y2="12"/>
+      <polygon points="13,17 21,21 13,25" fill="#f59e0b" stroke="none"/>
+    </g>
+
+    <!-- Middle Details -->
+    <text x="108" y="31" class="mono" font-size="10" fill="#64748b" letter-spacing="1.4">DESKTOP APP // 03</text>
+    <text x="108" y="56" class="sans" font-size="20" font-weight="700" fill="#f8fafc">CineBook <tspan font-weight="400" fill="#64748b">—</tspan> <tspan font-size="16.5" font-weight="600" fill="#cbd5e1">Movie Ticket Booking System</tspan></text>
+    <text x="108" y="78" class="sans" font-size="12" fill="#9fb1c8">Python GUI application for fast movie selection,</text>
+    <text x="108" y="96" class="sans" font-size="12" fill="#9fb1c8">streamlined ticket booking &amp; instant summaries.</text>
+
+    <!-- Right Language & CTA -->
+    <g class="mono">
+      <circle cx="678" cy="40" r="4.5" fill="#3572A5"/>
+      <text x="690" y="44" font-size="11.5" fill="#cbd5e1">Python</text>
+      <rect x="752" y="29" width="84" height="21" rx="10" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.45"/>
+      <text x="794" y="43" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fcd34d" letter-spacing="0.8">GUI APP</text>
+
+      <rect x="674" y="66" width="162" height="30" rx="8" fill="#0f2338" stroke="#00f0ff" stroke-opacity="0.5"/>
+      <text x="755" y="85" text-anchor="middle" font-size="11" font-weight="600" fill="#67e8f9" letter-spacing="0.8">INSPECT REPO ↗</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="858" height="118" rx="14" fill="none" stroke="#1e3148" stroke-width="1.2"/>
+</svg>
