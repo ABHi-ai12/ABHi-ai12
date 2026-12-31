@@ -8,19 +8,7 @@
 <br/><br/>
 
 <!-- QUICK STATUS & UPLINK BADGES -->
-<a href="https://abhi-arya.vercel.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-LIVE-0d1117?style=for-the-badge&logo=vercel&logoColor=00f0ff&labelColor=0b1322" alt="Live Portfolio" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/abhinav-arya-ba98a037a">
-  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YmRmOCI%2BPHBhdGggZD0iTTE5IDNBMiAyIDAgMCAxIDIxIDVWMTlBMiAyIDAgMCAxIDE5IDIxSDVBMiAyIDAgMCAxIDMgMTlWNUEyIDIgMCAwIDEgNSAzSDE5TTE4LjUgMTguNVYxMy4yQTMuMjYgMy4yNiAwIDAgMCAxNS4yNCA5Ljk0QzE0LjM5IDkuOTQgMTMuNCAxMC40NiAxMi45MiAxMS4yNFYxMC4xM0gxMC4xM1YxOC41SDEyLjkyVjEzLjU3QzEyLjkyIDEyLjggMTMuNTQgMTIuMTcgMTQuMzEgMTIuMTdBMS40IDEuNCAwIDAgMSAxNS43MSAxMy41N1YxOC41SDE4LjVNNi44OCA4LjU2QTEuNjggMS42OCAwIDAgMCA4LjU2IDYuODhDOC41NiA1Ljk1IDcuODEgNS4xOSA2Ljg4IDUuMTlBMS42OSAxLjY5IDAgMCAwIDUuMTkgNi44OEM1LjE5IDcuODEgNS45NSA4LjU2IDYuODggOC41Nk04LjI3IDE4LjVWMTAuMTNINS41VjE4LjVIOC4yN1oiLz48L3N2Zz4%3D&labelColor=0b1322" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="mailto:abhinavarya7983@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-UPLINK-0d1117?style=for-the-badge&logo=gmail&logoColor=a78bfa&labelColor=0b1322" alt="Email" />
-</a>
-&nbsp;
-<img src="https://img.shields.io/badge/STATUS-BUILDING-0d1117?style=for-the-badge&logo=statuspage&logoColor=10b981&labelColor=0b1322" alt="Status: Building" />
+<a href="https://abhi-arya.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-0d1117?style=for-the-badge&logo=vercel&logoColor=00f0ff&labelColor=0b1322" alt="Live Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/abhinav-arya-ba98a037a"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YmRmOCI%2BPHBhdGggZD0iTTE5IDNBMiAyIDAgMCAxIDIxIDVWMTlBMiAyIDAgMCAxIDE5IDIxSDVBMiAyIDAgMCAxIDMgMTlWNUEyIDIgMCAwIDEgNSAzSDE5TTE4LjUgMTguNVYxMy4yQTMuMjYgMy4yNiAwIDAgMCAxNS4yNCA5Ljk0QzE0LjM5IDkuOTQgMTMuNCAxMC40NiAxMi45MiAxMS4yNFYxMC4xM0gxMC4xM1YxOC41SDEyLjkyVjEzLjU3QzEyLjkyIDEyLjggMTMuNTQgMTIuMTcgMTQuMzEgMTIuMTdBMS40IDEuNCAwIDAgMSAxNS43MSAxMy41N1YxOC41SDE4LjVNNi44OCA4LjU2QTEuNjggMS42OCAwIDAgMCA4LjU2IDYuODhDOC41NiA1Ljk1IDcuODEgNS4xOSA2Ljg4IDUuMTlBMS42OSAxLjY5IDAgMCAwIDUuMTkgNi44OEM1LjE5IDcuODEgNS45NSA4LjU2IDYuODggOC41Nk04LjI3IDE4LjVWMTAuMTNINS41VjE4LjVIOC4yN1oiLz48L3N2Zz4%3D&labelColor=0b1322" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:abhinavarya7983@gmail.com"><img src="https://img.shields.io/badge/EMAIL-UPLINK-0d1117?style=for-the-badge&logo=gmail&logoColor=a78bfa&labelColor=0b1322" alt="Email" /></a>&nbsp;&nbsp;<img src="https://img.shields.io/badge/STATUS-BUILDING-0d1117?style=for-the-badge&logo=statuspage&logoColor=10b981&labelColor=0b1322" alt="Status: Building" />
 
 <br/><br/>
 
@@ -80,19 +68,11 @@
 <br/>
 
 <p align="center">
-  <a href="https://github.com/ABHi-ai12/kaam-katha">
-    <img src="./assets/project-kaamkatha.svg" alt="KaamKatha — Voice-First Hinglish Work Ledger" width="49%" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/ABHi-ai12/Live-Portfolio">
-    <img src="./assets/project-portfolio.svg" alt="Live Portfolio — Interactive 3D Developer Showcase" width="49%" />
-  </a>
+  <a href="https://github.com/ABHi-ai12/kaam-katha"><img src="./assets/project-kaamkatha.svg" alt="KaamKatha — Voice-First Hinglish Work Ledger" width="49%" /></a>&nbsp;<a href="https://github.com/ABHi-ai12/Live-Portfolio"><img src="./assets/project-portfolio.svg" alt="Live Portfolio — Interactive 3D Developer Showcase" width="49%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ABHi-ai12/Movie_Ticket_Booking_System">
-    <img src="./assets/project-cinebook.svg" alt="CineBook — Movie Ticket Booking System" width="99%" />
-  </a>
+  <a href="https://github.com/ABHi-ai12/Movie_Ticket_Booking_System"><img src="./assets/project-cinebook.svg" alt="CineBook — Movie Ticket Booking System" width="99%" /></a>
 </p>
 
 <div align="center">
@@ -147,17 +127,7 @@ Open to collaborating on **Python**, **full-stack web apps**, **AI tools**, and 
 
 <br/>
 
-<a href="https://abhi-arya.vercel.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-abhi--arya.vercel.app-0d1117?style=for-the-badge&logo=vercel&logoColor=00f0ff&labelColor=0b1322" alt="Portfolio" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/abhinav-arya-ba98a037a">
-  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YmRmOCI%2BPHBhdGggZD0iTTE5IDNBMiAyIDAgMCAxIDIxIDVWMTlBMiAyIDAgMCAxIDE5IDIxSDVBMiAyIDAgMCAxIDMgMTlWNUEyIDIgMCAwIDEgNSAzSDE5TTE4LjUgMTguNVYxMy4yQTMuMjYgMy4yNiAwIDAgMCAxNS4yNCA5Ljk0QzE0LjM5IDkuOTQgMTMuNCAxMC40NiAxMi45MiAxMS4yNFYxMC4xM0gxMC4xM1YxOC41SDEyLjkyVjEzLjU3QzEyLjkyIDEyLjggMTMuNTQgMTIuMTcgMTQuMzEgMTIuMTdBMS40IDEuNCAwIDAgMSAxNS43MSAxMy41N1YxOC41SDE4LjVNNi44OCA4LjU2QTEuNjggMS42OCAwIDAgMCA4LjU2IDYuODhDOC41NiA1Ljk1IDcuODEgNS4xOSA2Ljg4IDUuMTlBMS42OSAxLjY5IDAgMCAwIDUuMTkgNi44OEM1LjE5IDcuODEgNS45NSA4LjU2IDYuODggOC41Nk04LjI3IDE4LjVWMTAuMTNINS41VjE4LjVIOC4yN1oiLz48L3N2Zz4%3D&labelColor=0b1322" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="mailto:abhinavarya7983@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-SEND_MESSAGE-0d1117?style=for-the-badge&logo=gmail&logoColor=a78bfa&labelColor=0b1322" alt="Email" />
-</a>
+<a href="https://abhi-arya.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-abhi--arya.vercel.app-0d1117?style=for-the-badge&logo=vercel&logoColor=00f0ff&labelColor=0b1322" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/abhinav-arya-ba98a037a"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YmRmOCI%2BPHBhdGggZD0iTTE5IDNBMiAyIDAgMCAxIDIxIDVWMTlBMiAyIDAgMCAxIDE5IDIxSDVBMiAyIDAgMCAxIDMgMTlWNUEyIDIgMCAwIDEgNSAzSDE5TTE4LjUgMTguNVYxMy4yQTMuMjYgMy4yNiAwIDAgMCAxNS4yNCA5Ljk0QzE0LjM5IDkuOTQgMTMuNCAxMC40NiAxMi45MiAxMS4yNFYxMC4xM0gxMC4xM1YxOC41SDEyLjkyVjEzLjU3QzEyLjkyIDEyLjggMTMuNTQgMTIuMTcgMTQuMzEgMTIuMTdBMS40IDEuNCAwIDAgMSAxNS43MSAxMy41N1YxOC41SDE4LjVNNi44OCA4LjU2QTEuNjggMS42OCAwIDAgMCA4LjU2IDYuODhDOC41NiA1Ljk1IDcuODEgNS4xOSA2Ljg4IDUuMTlBMS42OSAxLjY5IDAgMCAwIDUuMTkgNi44OEM1LjE5IDcuODEgNS45NSA4LjU2IDYuODggOC41Nk04LjI3IDE4LjVWMTAuMTNINS41VjE4LjVIOC4yN1oiLz48L3N2Zz4%3D&labelColor=0b1322" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:abhinavarya7983@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND_MESSAGE-0d1117?style=for-the-badge&logo=gmail&logoColor=a78bfa&labelColor=0b1322" alt="Email" /></a>
 
 <br/><br/>
 
