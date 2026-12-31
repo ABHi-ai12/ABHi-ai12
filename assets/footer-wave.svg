@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 112" width="860" height="112" role="img" aria-label="Footer cyber wave">
+  <defs>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.26"/>
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="40" y1="0" x2="820" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00f0ff" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#8b5cf6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="860" height="112" rx="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="860" height="112" fill="#0d1117"/>
+
+    <!-- Glowing Top Horizon Divider -->
+    <line x1="40" y1="18" x2="820" y2="18" stroke="url(#lineGrad)" stroke-width="1.4"/>
+
+    <!-- Animated Dual Cyber Waves -->
+    <path fill="url(#wave1)" d="M0,48 C140,86 280,14 430,52 C580,90 720,20 860,50 L860,112 L0,112 Z">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,48 C140,86 280,14 430,52 C580,90 720,20 860,50 L860,112 L0,112 Z;
+                M0,56 C140,20 280,86 430,44 C580,14 720,82 860,46 L860,112 L0,112 Z;
+                M0,48 C140,86 280,14 430,52 C580,90 720,20 860,50 L860,112 L0,112 Z"/>
+    </path>
+
+    <path fill="url(#wave2)" d="M0,64 C160,26 320,96 470,58 C620,24 740,86 860,60 L860,112 L0,112 Z">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M0,64 C160,26 320,96 470,58 C620,24 740,86 860,60 L860,112 L0,112 Z;
+                M0,52 C160,92 320,28 470,66 C620,94 740,28 860,56 L860,112 L0,112 Z;
+                M0,64 C160,26 320,96 470,58 C620,24 740,86 860,60 L860,112 L0,112 Z"/>
+    </path>
+
+    <text x="430" y="92" text-anchor="middle" class="mono" font-size="11" letter-spacing="2" fill="#e2e8f0">CRAFTED FOR CLARITY &amp; SCALE  •  <tspan fill="#00f0ff">ABHINAV ARYA</tspan>  //  <tspan fill="#a78bfa">ABHi-ai12</tspan></text>
+  </g>
+</svg>
